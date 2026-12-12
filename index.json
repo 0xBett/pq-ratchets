@@ -15,6 +15,23 @@
       "title": "Keccak-f[1600] at 21,873 gas with overlapping rho destinations and an early chi load",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4025",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4025",
+        "problem": "pq-ratchets",
+        "returned_points": "805",
+        "total_award_budgets": "69260",
+        "total_awarded": "69260",
+        "total_impact_points": "0",
+        "total_initial_points": "69260",
+        "total_note_points": "135",
+        "total_reserved_points": "0",
+        "total_returned_points": "13825",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-524-1024bb853dee-32566020d888.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49026597660",
-      "updatedAt": "2026-12-12T21:22:39.673Z",
+      "updatedAt": "2026-12-12T21:22:43.888Z",
       "commentId": 7659898918,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-544-9910379df1b1-093313f714c3",

@@ -15,18 +15,38 @@
       "title": "leanpcs-gf128-mulfield-coset8-evm is not its pinned upstream fold and its ok flag is forgeable after the fact",
       "status": "credited",
       "points": "30",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "30",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "30",
+        "points": "30",
+        "problem": "pq-ratchets",
+        "returned_points": "0",
+        "total_award_budgets": "69290",
+        "total_awarded": "69290",
+        "total_impact_points": "0",
+        "total_initial_points": "69290",
+        "total_note_points": "165",
+        "total_reserved_points": "0",
+        "total_returned_points": "13825",
+        "transferable": false
+      },
       "awardBudget": "30",
       "initialPaid": "30",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-544-9910379df1b1-093313f714c3",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-544-9910379df1b1-093313f714c3.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49026597660",
-      "updatedAt": "2026-12-12T21:26:28.706Z",
+      "updatedAt": "2026-12-12T21:26:36.567Z",
       "commentId": 7660066772,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-524-1024bb853dee-32566020d888",

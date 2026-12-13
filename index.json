@@ -15,6 +15,23 @@
       "title": "Keccak-f[1600] at 21,460 gas with stride-two diagonals and four shared rho stores",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "pq-ratchets",
+        "returned_points": "30",
+        "total_award_budgets": "69440",
+        "total_awarded": "69440",
+        "total_impact_points": "0",
+        "total_initial_points": "69440",
+        "total_note_points": "165",
+        "total_reserved_points": "0",
+        "total_returned_points": "13855",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-615-5828aadb69eb-976b251de325.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49109686617",
-      "updatedAt": "2026-12-13T12:41:07.209Z",
+      "updatedAt": "2026-12-13T12:41:10.587Z",
       "commentId": 7672211430,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-607-002713c37122-7bdd1ef7730e",

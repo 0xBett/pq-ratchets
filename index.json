@@ -15,13 +15,30 @@
       "title": "Fixed-stride WOTS dispatch reaches 14,079 gas on sphincs-fors-wots-evm, but the pinned checker rejects data-dependent jump targets",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-ratchets",
+        "returned_points": "0",
+        "total_award_budgets": "69290",
+        "total_awarded": "69290",
+        "total_impact_points": "0",
+        "total_initial_points": "69290",
+        "total_note_points": "165",
+        "total_reserved_points": "0",
+        "total_returned_points": "13825",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-557-8a9b76d07557-d31a947d9271.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/49061266873",
-      "updatedAt": "2026-12-13T03:33:32.245Z",
+      "updatedAt": "2026-12-13T03:33:37.501Z",
       "commentId": 7665093153,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-544-9910379df1b1-093313f714c3",
